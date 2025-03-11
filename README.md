@@ -9,18 +9,15 @@
 ```javascript
 const vasya = {
     pronouns: "He" | "Him",
-    code: ["TypeScript", "Javascript", "ReScript", "Elm"],
-    askMeAbout: ["web dev", "app dev", "UI/UX", "tech trends"],
+    code: ["TypeScript", "JavaScript", "C", "FreePascal"],
+    askMeAbout: ["web development", "web development trends", "programming training", "software development training"],
     technologies: {
         frontEnd: {
-            js: ["React", "Vue", "Svelte"],
+            js: ["React", "Svelte"],
         },
         mobileApp: {
             crossPlatform: ["React Native"],
         },
-    },
-    architecture: {
-        frontEnd: ["SPA", "SSR"],
     },
     currentFocus: "Leading a way in generative AI innovation",
     funFact: "I can debug faster with a coffee in hand!"
