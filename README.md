@@ -4,11 +4,14 @@ I write TypeScript for the browser and the server. My portfolio explores sound, 
 
 ## Selected work
 
-| Open a demo | What to try | Source |
-| --- | --- | --- |
-| [Foley Desk](https://kiskiscat.github.io/foley-desk/) | Score an eight-second film with footsteps, a creaking door and keys. | [Code](https://github.com/kiskiscat/foley-desk) |
-| [Blind Postcard](https://kiskiscat-blind-postcard.tuftedcacao7.chatgpt.site) | Choose a picture while a friend writes the caption. Open the finished postcard together. | [Code](https://github.com/kiskiscat/blind-postcard) |
-| [Queue du Jour](https://kiskiscat-queue-du-jour.tuftedcacao7.chatgpt.site) | Run the bakery counter in one tab and take a numbered ticket in another. | [Code](https://github.com/kiskiscat/queue-du-jour) |
+**[Foley Desk](https://kiskiscat.github.io/foley-desk/)** · [Source code](https://github.com/kiskiscat/foley-desk)<br>
+Score an eight-second film with footsteps, a creaking door and keys.
+
+**[Blind Postcard](https://kiskiscat-blind-postcard.tuftedcacao7.chatgpt.site)** · [Source code](https://github.com/kiskiscat/blind-postcard)<br>
+Choose a picture while a friend writes the caption. Open the finished postcard together.
+
+**[Queue du Jour](https://kiskiscat-queue-du-jour.tuftedcacao7.chatgpt.site)** · [Source code](https://github.com/kiskiscat/queue-du-jour)<br>
+Run the bakery counter in one tab and take a numbered ticket in another.
 
 <details>
 <summary><strong>Explore 12 more demos</strong></summary>
